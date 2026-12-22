@@ -1,0 +1,21 @@
+:root {
+  --ink: #f2eee7;
+  --ink-2: #f2eee79e;
+  --ink-3: #f2eee747;
+  --line: #f2eee72e;
+  --accent: #ff3a26;
+  --live: #3ddc84;
+  --bg: #000000;
+  --f-display: "Geist", "Helvetica Neue", -apple-system, BlinkMacSystemFont, sans-serif;
+  --f-serif: var(--f-display);
+  --f-mono: var(--f-display);
+  --gutter: clamp(16px, 3.2vw, 48px);
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+body.light {
+  --ink: #141312;
+  --ink-2: #14131299;
+  --ink-3: #1413124d;
+  --line: #14131233;
+}
